@@ -1,0 +1,14 @@
+'''# Step 1: Create folder and put all files inside
+mkdir smartresume && cd smartresume
+
+# Step 2: Create the files as shown above
+
+# Step 3: Install dependencies
+pip install -r requirements.txt
+
+# Step 4: Download SpaCy model
+python -m spacy download en_core_web_sm
+
+# Step 5: Run the app
+streamlit run app.py
+'''
